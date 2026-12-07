@@ -92,6 +92,9 @@ jobs:
           cp commercial-structure-v092.js ux-tone-v093.js robust-v094.js robust-v0941.js "$ASSET_DIR/"
           cp materials-v095.js status-history-v096.js history-detail-v097.js context-engine-v101.js closure-guard-v106.js "$ASSET_DIR/"
 
+      - name: Test web engine
+        run: node tests/negocia.test.js
+
       - name: Build unsigned release AAB
         working-directory: android-negocia
         run: gradle --no-daemon --stacktrace :app:bundleRelease

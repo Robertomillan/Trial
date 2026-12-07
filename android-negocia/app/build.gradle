@@ -10,8 +10,8 @@ android {
         applicationId 'com.negociaai.app'
         minSdk 24
         targetSdk 36
-        versionCode 100
-        versionName '1.0.0-closedtest1'
+        versionCode 101
+        versionName '1.0.1-closedtest2'
     }
 
     buildTypes {
